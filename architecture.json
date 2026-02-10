@@ -1,0 +1,77 @@
+{
+  "book_id": "renaissance-italian-pastoral-class-struggle",
+  "title": "The Perfume of Fracture",
+  "tagline": "In an era of cultivated beauty, a peasant must choose between the ancient, living world of the olive groves and the violent new order of a silk merchant's pastoral dream.",
+  "target_words": 64009,
+  "actual_words": 64009,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Erasure of Nature",
+    "The Aesthetics of Power",
+    "Memory and Progress",
+    "The Silence of the Subjugated"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Silence of the Axe",
+      "words": 5334
+    },
+    {
+      "ch": 2,
+      "title": "To Drown in a Green Tide",
+      "words": 5334
+    },
+    {
+      "ch": 3,
+      "title": "The Complication of Decay",
+      "words": 5334
+    },
+    {
+      "ch": 4,
+      "title": "A Lesson in Anchoring",
+      "words": 5334
+    },
+    {
+      "ch": 5,
+      "title": "The Perfume of Fracture",
+      "words": 5334
+    },
+    {
+      "ch": 6,
+      "title": "A Flood of Bodies, A Flood of Time",
+      "words": 5334
+    },
+    {
+      "ch": 7,
+      "title": "The Refuge of a Pause",
+      "words": 5334
+    },
+    {
+      "ch": 8,
+      "title": "The Stillness After the Fire",
+      "words": 5334
+    },
+    {
+      "ch": 9,
+      "title": "The Lock's True Key",
+      "words": 5334
+    },
+    {
+      "ch": 10,
+      "title": "The Hum of a Mended World",
+      "words": 5334
+    },
+    {
+      "ch": 11,
+      "title": "A Sentence of Silence",
+      "words": 5334
+    },
+    {
+      "ch": 12,
+      "title": "The Last Note in the Soil",
+      "words": 5334
+    }
+  ]
+}
